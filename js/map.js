@@ -25,10 +25,10 @@ function initMap() {
     scrollWheelZoom: true // equivalent to gestureHandling: 'greedy'
   });
 
-  // Add OpenStreetMap tile layer
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-    maxZoom: 19
+  // Add OpenTopoMap terrain tile layer
+  L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: 'Map data: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, <a href="http://viewfinderpanoramas.org">SRTM</a> | Map style: &copy; <a href="https://opentopomap.org">OpenTopoMap</a> (<a href="https://creativecommons.org">CC-BY-SA</a>)'
   }).addTo(map);
 
   displayMountains(map);
@@ -824,6 +824,15 @@ function mapData(){
       elevation_m: 3028,
       year: 2024
       },
+    the_pterodactyl_bc:{
+      name: "The Pterodactyl", 
+      coords: {
+          lat: 51.21261,
+          lng: -117.46325
+        },
+      elevation_m: 2302,
+      year: 2024
+    },
     cox_hill_ne_ab:{
       name: "Cox Hill NE Summit", 
       coords: {
@@ -1076,6 +1085,123 @@ function mapData(){
       elevation_m: 3050,
       year: 2026
       },
+    chickadee_peak_bc:{
+      name: "Chickadee Peak", 
+      coords: {
+          lat: 51.26052,
+          lng: -116.13475
+        },
+      elevation_m: 2811,
+      year: 2026
+      },
+    scout_peak_ca:{
+      name: "Scout Peak", 
+      coords: {
+          lat: 36.47981, 
+          lng: -121.19963
+        },
+      elevation_m: 794,
+      year: 2026
+      },
+    north_chalone_peak_ca:{
+      name: "North Chalone Peak", 
+      coords: {
+          lat: 36.44761,
+          lng: -121.19566
+        },
+      elevation_m: 1007,
+      year: 2026
+      },
+    lipalian_mountain_ab:{
+      name: "Lipalian Mountain", 
+      coords: {
+          lat: 51.42706,
+          lng: -116.09732,
+        },
+      elevation_m: 2710,
+      year: 2026
+      },
+    purple_mound_ab:{
+      name: "Purple Mound", 
+      coords: {
+          lat: 51.43228,
+          lng: -116.08458,
+        },
+      elevation_m: 2622,
+      year: 2026
+      },
+    mount_baldy_ab:{
+      name: "Mount Baldy", 
+      coords: {
+          lat: 51.01254,
+          lng: -115.04997,
+        },
+      elevation_m: 2192,
+      year: 2026
+      },
+    buchanan_ridge_ab:{
+      name: "Buchanan Ridge", 
+      coords: {
+          lat: 49.04028, 
+          lng: -113.98581,
+        },
+      elevation_m: 2409,
+      year: 2026
+      },
+    buchanan_peak_ab:{
+      name: "Buchanan Peak", 
+      coords: {
+          lat: 49.04473,
+          lng: -113.99873,
+        },
+      elevation_m: 2565,
+      year: 2026
+      },
+    mount_carthew_ab:{
+      name: "Mount Carthew", 
+      coords: {
+          lat: 49.03186, 
+          lng: -114.00156,
+        },
+      elevation_m: 2587,
+      year: 2026
+      },
+    cowboy_ridge_bc:{
+      name: "Cowboy Ridge", 
+      coords: {
+          lat: 50.02617, 
+          lng: -122.86938,
+        },
+      elevation_m: 2026,
+      year: 2026
+      },
+    nigel_peak_ab:{
+      name: "Nigel Peak", 
+      coords: {
+          lat: 52.23940,
+          lng: -117.17189,
+        },
+      elevation_m: 3211,
+      year: 2026
+      },
+    cascade_mountain_ab:{
+      name: "Cascade Mountain", 
+      coords: {
+          lat: 51.22910,
+          lng: -115.56319,
+        },
+      elevation_m: 3006,
+      year: 2026
+      },
+    perley_rock_bc:{
+      name: "Perley Rock", 
+      coords: {
+          lat: 51.24853, 
+          lng: -117.44207,
+        },
+      elevation_m: 2392,
+      year: 2026
+      },
 }
 
   return dataset; 
@@ -1147,10 +1273,24 @@ function statsData(){
     /*
     Little Crowfoot - 8, 775
     Crowfoot Mountain - 13, 1250
+    Chickadee Peak - 17, 1200
+    Scout Peak - 11, 650
+    North Chalone Peak - 14, 700 
+    Tent Ridge - 8, 800
+    Lipalian & Purple - 12, 700
+    Baldy Traverse - 8, 1000
+    Cascade Trail Run - 48, 1400
+    Buchanan, Carthew - 26, 1925
+    Garibaldi - 37, 2000
+    Nigel - 11, 1200
+    Temple - 17, 1700
+    Rockwall - 56, 2600
+    Cascade - 20, 1600
+    Perley Rock - 13, 1300
     */
     2026: {
-      distance_km: 21,
-      vertical_m: 2025,
+      distance_km: 319,
+      vertical_m: 20800,
     },
   }
 
